@@ -133,7 +133,7 @@ img { max-width:100%; }
       <span class="stat"><b>7</b> carousels (5 slides)</span>
       <span class="stat"><b>5</b> reels, one a week</span>
       <span class="stat">Feed size <b>1080 × 1350</b> · reels <b>1080 × 1920</b></span>
-      <span class="stat">Designs ready: <b>Dec 1 to 3</b></span>
+      <span class="stat">Designs ready: <b>Dec 1–3, 6, 7, 9, 10, 14</b></span>
     </div>
   </div>
 </header>
@@ -219,28 +219,28 @@ const POSTS = [
     make: "Re-post the 30-second travel montage we already made for Facebook (beat-cut, no voice-over), cut to 9:16 for Reels. End card: \"Sebu Sanctuary · Coming soon\".",
     photos: "promo/sebu-facebook render",
     caption: "Waterfalls, lotus lakes, hot chocolate from local cacao and the music of the Tboli people. Welcome to Lake Sebu. 🎶 Sound on." },
-  { d: 6, f: "Static", pillar: "Explore Lake Sebu", style: "B", refs: "52, 57", title: "Lake Sebu is not just one lake",
-    make: "Big title \"3 LAKES\" over a boat-on-the-lake photo, with a strip naming Lake Sebu, Lake Seloton and Lake Lahit.",
+  { d: 6, f: "Static", pillar: "Explore Lake Sebu", style: "B", refs: "52, 57", title: "Lake Sebu is not just one lake", designs: [["d6.jpg","3 LAKES"]],
+    make: "Big title \"3 LAKES\" over Kingsley's lotus photo, with labels naming Lake Sebu, Lake Seloton and Lake Lahit.",
     photos: "explore/ (lakes, lotus, canoe)",
     caption: "Lake Sebu is actually three lakes: Lake Sebu, Lake Seloton and Lake Lahit. Calm water, lotus flowers and floating fish farms. Which one would you paddle first?" },
 
-  { d: 7, f: "Static", pillar: "Explore Lake Sebu", style: "B", refs: "17, 16", title: "Seven Falls, 8 minutes from our door",
-    make: "\"SEVEN FALLS\" in huge letters with the waterfall cutting through them. Marigold strip: \"8 min from Sebu Sanctuary\".",
+  { d: 7, f: "Static", pillar: "Explore Lake Sebu", style: "B", refs: "17, 16", title: "Seven Falls, 8 minutes from our door", designs: [["d7.jpg","Seven Falls"]],
+    make: "Big stacked \"SEVEN FALLS\" title over the forest path to the falls. Info bar: \"8 minutes from Sebu Sanctuary\" and \"best time: early morning\".",
     photos: "explore/ falls gallery",
     caption: "Seven waterfalls tumbling through the forest, and a zipline that flies you right over them. Go early for soft light and fewer people, and wear shoes with good grip. Tag who you'd ride the zipline with." },
-  { d: 9, f: "Carousel", pillar: "Explore Lake Sebu", style: "E", refs: "your example", title: "5 things to do in Lake Sebu",
+  { d: 9, f: "Carousel", pillar: "Explore Lake Sebu", style: "E", refs: "C7, colour-block", title: "4 things to do in Lake Sebu", designs: [["dec9-k0.jpg","1 · Search cover"],["dec9-k2.jpg","2 · Seven Falls"],["dec9-k3.jpg","3 · The lake"],["dec9-k4.jpg","4 · T'Daan Kini"],["dec9-k5.jpg","5 · Sebul Cacao"]],
     slides: [
-      "Cover: \"5 things to do in Lake Sebu\" · Swipe →",
-      "Tip 01 · Seven Falls and the zipline: an easy walk to the first falls, or fly above them.",
-      "Tip 02 · Canoe at sunrise and eat fresh tilapia: the lake is calmest in the morning.",
-      "Tip 03 · Swim at T'Daan Kini: a cool natural pool below forest waterfalls.",
-      "Tip 04 · Sebul Cacao Farm: see the pods harvested and taste hot chocolate made from the farm's own cacao. Save and follow."
+      "Cover: search box \"What to do in Lake Sebu?\" with \"4 things to do in Lake Sebu\" as the result · Swipe →",
+      "01 · Chase all seven falls, and ride the zipline over them. 8 minutes from Sebu Sanctuary.",
+      "02 · Paddle out at sunrise, then tilapia fresh from the water.",
+      "03 · Swim below the falls at T'Daan Kini. Bring water shoes.",
+      "04 · End with hot chocolate at Sebul Cacao Farm, with a view of the lake."
     ],
     photos: "explore/ (falls, lakes, tdaan-kini, cacao)",
     caption: "Your Lake Sebu bucket list, sorted. Save this for your trip and share it with the friend who keeps saying \"next year\"." },
-  { d: 10, f: "Static", pillar: "Coming soon", style: "A", refs: "46", title: "Your highland getaway is taking shape",
-    make: "Behind the scenes. Golden-hour build photo, script headline like ref 46. No finish date.",
-    photos: "build/ (construction progress)",
+  { d: 10, f: "Static", pillar: "Coming soon", style: "A", refs: "2", title: "Your highland getaway is taking shape", designs: [["dec10.jpg","Taking shape door hanger"]],
+    make: "A cream door hanger on a brass handle in front of a Sebu bedroom with the mountain view: \"Taking shape\", \"Coming soon\", \"Follow for updates\". No finish date.",
+    photos: "rooms/bedroom-one-view-tall",
     caption: "Every beam, every stone, built with local hands and a lot of care. Sebu Sanctuary is taking shape above Lake Seloton. Follow along as we get ready." },
   { d: 11, f: "Reel", pillar: "Tboli culture", style: "A", refs: "-", title: "The s'loli over Lake Seloton",
     make: "ArJay plays the Tboli bamboo flute on the hill above the lake. Let the flute play with no music on top. Text: \"Sound on\" then \"ArJay, our cultural advisor\".",
@@ -257,9 +257,9 @@ const POSTS = [
     photos: "nature/, views/, food/ (Kingsley's macro shots work well here)",
     caption: "No alarms, no rush. Just mist, lake fish and golden hills. This is what a weekend in Lake Sebu feels like." },
 
-  { d: 14, f: "Static", pillar: "Tboli culture", style: "C", refs: "5, 22", title: "T'nalak, the cloth of dreams",
-    make: "Postcard layout: a weaver's hands on the loom in a polaroid, a fabric swatch, a stamp, and a handwritten line \"woven from dreams\".",
-    photos: "culture/ (t'nalak, weaving)",
+  { d: 14, f: "Static", pillar: "Tboli culture", style: "C", refs: "10", title: "T'nalak, the cloth of dreams", designs: [["dec14.jpg","DREAM strips"]],
+    make: "Five tall photo strips spelling DREAM, with the words \"T'nalak · the · cloth · of · dreams\" underneath.",
+    photos: "culture/ plus two Wikimedia Commons photos (credited on the post)",
     caption: "Tboli women are known as dream weavers. T'nalak is woven by hand from abaca, with patterns that traditionally come to the weaver in her dreams, and one piece can take months. The late Lang Dulay, a National Living Treasure, taught many of today's weavers.",
     note: "Show ArJay before posting." },
   { d: 16, f: "Carousel", pillar: "Tboli culture", style: "E", refs: "your example", title: "Visiting Tboli culture with respect",
