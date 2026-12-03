@@ -1723,3 +1723,40 @@ button.ch-ph:hover img { transform: scale(1.05); }
   .sx-facts li:nth-last-child(-n+2) { border-bottom: 0; }
   .sx-strip { grid-template-columns: 1fr 1fr; grid-auto-rows: 150px; height: auto; }
 }
+
+/* ---------- Explore submenu in the main nav ---------- */
+.nav-drop { position: relative; display: flex; align-items: center; gap: 2px; }
+.nav-drop-btn {
+  width: 26px; height: 26px; padding: 0; border: 0; border-radius: 50%;
+  display: grid; place-items: center; background: transparent; color: inherit;
+  transition: transform .3s var(--ease), background-color .2s;
+}
+.nav-drop-btn:hover { background: rgba(255,255,255,.14); }
+.scrolled .nav-drop-btn:hover { background: var(--sea-pale); }
+.nav-sub {
+  position: absolute; top: 100%; left: -18px; z-index: 5;
+  min-width: 240px; margin-top: 12px; padding: 8px;
+  display: flex; flex-direction: column;
+  background: var(--shell); color: var(--ink);
+  border-radius: 14px; box-shadow: var(--shadow);
+  opacity: 0; visibility: hidden; transform: translateY(6px);
+  transition: opacity .22s, transform .22s var(--ease), visibility .22s;
+}
+.nav-sub::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; }   /* keeps hover alive across the gap */
+.nav-drop:hover .nav-sub, .nav-drop:focus-within .nav-sub, .nav-drop.open .nav-sub { opacity: 1; visibility: visible; transform: none; }
+.nav-drop:hover .nav-drop-btn, .nav-drop.open .nav-drop-btn { transform: rotate(180deg); }
+.main-nav .nav-sub a { padding: 10px 14px; border-radius: 10px; font-size: .92rem; white-space: nowrap; }
+.main-nav .nav-sub a::after { display: none; }
+.main-nav .nav-sub a:hover { background: var(--sea-pale); }
+.main-nav .nav-sub a[aria-current="page"] { color: var(--lagoon); background: var(--sea-pale); }
+@media (max-width: 960px) {
+  .nav-drop { flex-direction: column; gap: 8px; }
+  .nav-drop-btn { display: none; }
+  .nav-sub {
+    position: static; min-width: 0; margin: 0; padding: 0; gap: 2px;
+    background: none; color: #fff; box-shadow: none; text-align: center;
+    opacity: 1; visibility: visible; transform: none;
+  }
+  .main-nav .nav-sub a { font-family: var(--font-body); font-size: 1rem; font-weight: 600; opacity: .78; padding: 4px 10px; }
+  .main-nav .nav-sub a:hover, .main-nav .nav-sub a[aria-current="page"] { background: none; color: var(--sun-light); opacity: 1; }
+}

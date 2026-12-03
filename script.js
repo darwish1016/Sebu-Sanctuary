@@ -806,6 +806,16 @@
     }, { threshold: 0.2 }).observe(poolSec);
   } else if (poolSec) { poolSec.classList.add("in-view"); }
 
+  /* ---------- Explore submenu: the arrow button opens it on touch screens ---------- */
+  $$(".nav-drop").forEach(function (drop) {
+    var btn = $(".nav-drop-btn", drop);
+    if (!btn) return;
+    var set = function (open) { drop.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); };
+    btn.addEventListener("click", function (e) { e.stopPropagation(); set(!drop.classList.contains("open")); });
+    document.addEventListener("click", function (e) { if (!drop.contains(e.target)) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+  });
+
   /* ---------- Footer year ---------- */
   var yr = $("#year");
   if (yr) yr.textContent = new Date().getFullYear();
